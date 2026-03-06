@@ -1,0 +1,23 @@
+2013-5-6	15.0	Entertainment	test
+2013-5-5	100.0	Other	asddf
+2013-6-6	25.0	Other	test
+2015-1-1	1620.0	Food	test
+2013-5-6	2000.0	Entertainment	test
+2016-6-13	50.0	Education	Notebook
+2013-6-8	56.0	Transportation	akyaka
+2017-6-30	58.0	Transportation	returnin to home
+2013-6-5	25.0	Education	test2
+2011-2-28	166.0	Entertainment	entertainment
+2013-5-6	35.7	Entertainment	15.7
+2016-5-13	54.0	Education	test
+2016-5-13	2500.0	Other	test
+2013-2-28	240.0	Housing	rent
+2024-12-3	24.6	Shopping	gtx1080ti
+2019-2-24	16.0	Transportation	muðla
+2019-11-3	200.0	Shopping	gtx1080ti
+2013-2-1	165.0	Education	pen
+2013-5-6	25.0	Entertainment	circus
+2016-3-15	16.7	Transportation	going izmir
+2013-6-1	154.0	Housing	rent December
+2013-8-6	16.0	Entertainment	idk
+2013-6-24	25.0	Food	test

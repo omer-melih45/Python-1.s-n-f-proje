@@ -1,0 +1,7 @@
+Food:	1000
+Housing:	1000
+Transportation:	1000
+Education:	1000
+Entertainment:	1000
+Shopping:	1000
+Other:	1000
