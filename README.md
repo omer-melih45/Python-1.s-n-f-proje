@@ -1,1 +1,1 @@
-# Python-1.s-n-f-proje
+# Python-1.sınıf-proje
